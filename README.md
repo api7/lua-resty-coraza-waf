@@ -19,7 +19,7 @@ neither Go nor libre2.
 ## Install
 
 ```sh
-luarocks install https://github.com/api7/lua-resty-coraza-waf/releases/download/v0.1.0/lua-resty-coraza-waf-0.1.0-1.rockspec
+luarocks install https://github.com/api7/lua-resty-coraza-waf/releases/download/v0.1.1/lua-resty-coraza-waf-0.1.1-1.rockspec
 ```
 
 The rockspec downloads the release tarball and installs `resty/coraza.lua` and

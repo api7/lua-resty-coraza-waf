@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.1.1]
+
+### Security
+
+- Build `coraza_waf.so` with Go 1.27.5 and `golang.org/x/net` v0.64.0, which
+  fix CVE-2026-97044 (GO-2026-7051), CVE-2026-97047 (GO-2026-7052),
+  CVE-2026-97048 (GO-2026-7037), CVE-2026-97049 (GO-2026-7039),
+  CVE-2026-97050 (GO-2026-7038) and CVE-2026-97053 (GO-2026-7049).
+
 ## [0.1.0]
 
 ### Added
