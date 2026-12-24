@@ -129,7 +129,7 @@ local state = {
 }
 
 
-local _M = { version = "0.1.0" }
+local _M = { version = "0.1.1" }
 
 
 local function log_warn(...)
